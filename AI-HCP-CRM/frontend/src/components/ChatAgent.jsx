@@ -1,0 +1,1 @@
+export default function ChatAgent(){return <div><h2>AI Chat Assistant</h2><input placeholder="Ask AI"/></div>}

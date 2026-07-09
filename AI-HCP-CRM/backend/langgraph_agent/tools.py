@@ -1,0 +1,5 @@
+def log_interaction(): return "saved"
+def edit_interaction(): return "updated"
+def hcp_profile(): return "profile"
+def followup(): return "reminder"
+def sales_insight(): return "insight"

@@ -1,0 +1,1 @@
+export default function InteractionForm(){return <div><h2>Log Interaction Form</h2><input placeholder="Doctor Name"/><textarea placeholder="Notes"/></div>}
